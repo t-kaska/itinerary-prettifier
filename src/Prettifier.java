@@ -17,11 +17,7 @@ public class Prettifier {
             return;
         }
 
-//        if (args.length != 3) {
-//            printUsage();
-//            return;
-//        }
-//
+
         Path input = Paths.get(args[0]);
         Path output = Paths.get(args[1]);
         Path lookup = Paths.get(args[2]);
