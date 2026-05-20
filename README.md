@@ -54,6 +54,10 @@ itinerary-prettifier/
 
 From the project root:
 
+Create `input.txt` file
+
+Compile:
+
 ```bash
 javac -d build src/*.java
 ```
